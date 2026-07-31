@@ -1,0 +1,1 @@
+import definitely_missing_pkg  # pre-existing env failure — always present
